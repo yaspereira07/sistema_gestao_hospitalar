@@ -1,16 +1,18 @@
-package Sistema_Gestao_Hospitalar;
+package modelo;
+
+import estruturas.ListaConsultas;
 
 public class Paciente {
     private int prontuario;
     private String nome;
     private int idade;
-    private ListaEncadeada historico;
+    private ListaConsultas historico;
 
     public Paciente(int prontuario, String nome, int idade) {
         this.prontuario = prontuario;
         this.nome = nome;
         this.idade = idade;
-        this.historico = new ListaEncadeada();
+        this.historico = new ListaConsultas();
     }
 
     public int getProntuario() {
@@ -25,11 +27,12 @@ public class Paciente {
         return idade;
     }
 
-    public ListaEncadeada getHistorico() {
+    public ListaConsultas getHistorico() {
         return historico;
     }
 
+    @Override
     public String toString() {
-        return "Prontuário: " + prontuario + " | Nome: " + nome + " | Idade: " + idade;
+        return "Prontuário " + prontuario + " | " + nome + " | " + idade + " anos";
     }
 }

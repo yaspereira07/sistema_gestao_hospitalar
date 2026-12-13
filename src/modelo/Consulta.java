@@ -1,4 +1,4 @@
-package Sistema_Gestao_Hospitalar;
+package modelo;
 
 public class Consulta {
     private String data;
@@ -23,7 +23,8 @@ public class Consulta {
         return diagnostico;
     }
 
+    @Override
     public String toString() {
-        return "Data: " + data + " | Médico: " + medico + " | Diagnóstico: " + diagnostico;
+        return data + " | Dr(a). " + medico + " | " + diagnostico;
     }
 }
